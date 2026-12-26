@@ -1,16 +1,16 @@
 # eBlocker RU-Propaganda — статистика на последното обновяване
 
-Последно обновено: **2026-12-25 11:33 UTC**
+Последно обновено: **2026-12-26 10:59 UTC**
 
 - Домейни от ръчния (базов) списък: **274**
-- Общо уникални домейни след сливане: **1047631**
+- Общо уникални домейни след сливане: **1032949**
 
 ## Публични източници
 
 | URL | Домейни | Резултат |
 |---|---|---|
 | https://gist.githubusercontent.com/miglen/b95a5f4b1dc611f69d441462f6ee3324/raw/2667e7dbf3be6fe82eaafc850396eebbe95e68f4/hosts | 37 | 32 нови |
-| https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/multi.txt | 198253 | 198253 нови |
-| https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/popupads.txt | 72876 | 9250 нови |
-| https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/tif.txt | 870079 | 839814 нови |
-| https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/fake.txt | 9658 | 8 нови |
+| https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/multi.txt | 199057 | 199057 нови |
+| https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/popupads.txt | 73101 | 9238 нови |
+| https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/tif.txt | 854970 | 824340 нови |
+| https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/fake.txt | 9670 | 8 нови |
